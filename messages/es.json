@@ -1,0 +1,518 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "projects": "Proyectos",
+    "about": "Acerca de",
+    "contact": "Contacto"
+  },
+  "cta": {
+    "primary": "Hablemos"
+  },
+  "footer": {
+    "tagline": "Ingeniero de IA Generativa y Desarrollador Full Stack creando experiencias digitales inteligentes y escalables",
+    "rights": "Todos los derechos reservados.",
+    "columns": {
+      "navigate": "Navegar",
+      "connect": "Conectar"
+    },
+    "links": {
+      "projects": "Proyectos",
+      "about": "Acerca de",
+      "contact": "Contacto",
+      "email": "Correo electrónico",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "projects": {
+    "hero": {
+      "eyebrow": "Trabajos Seleccionados",
+      "title": "Proyectos de IA y Full-Stack Construidos para Impacto Real",
+      "subtitle": "Una colección de sistemas de IA agéntica, plataformas de generación aumentada por recuperación y aplicaciones full-stack de producción que he diseñado e implementado de principio a fin."
+    },
+    "filters": {
+      "all": "Todos los Trabajos",
+      "ai": "IA / Agéntica",
+      "fullstack": "Full-Stack"
+    },
+    "ai": {
+      "eyebrow": "Ingeniería de IA y Agéntica",
+      "title": "Sistemas de IA Generativa en Producción",
+      "subtitle": "Orquestación multi-agente, generación aumentada por recuperación y plataformas de IA conversacional construidas para confiabilidad a escala.",
+      "items": [
+        {
+          "title": "Agentic Research Assistant",
+          "description": "A multi-agent system that autonomously plans, retrieves, and synthesizes research across hundreds of sources using a graph-based reasoning pipeline.",
+          "tags": [
+            "LangGraph",
+            "LangChain",
+            "RAG",
+            "Pinecone",
+            "GPT-4"
+          ],
+          "impact": "Cut research time 70%"
+        },
+        {
+          "title": "Enterprise RAG Knowledge Hub",
+          "description": "Retrieval-augmented generation platform indexing internal documentation and policies, giving teams instant, source-cited answers.",
+          "tags": [
+            "LlamaIndex",
+            "Azure OpenAI",
+            "FastAPI",
+            "Qdrant"
+          ],
+          "impact": "10k+ queries served"
+        },
+        {
+          "title": "Conversational Voice Agent Platform",
+          "description": "Real-time voice assistant with low-latency function calling, handling scheduling and support workflows over live phone calls.",
+          "tags": [
+            "OpenAI Realtime API",
+            "Twilio",
+            "WebSockets",
+            "Python"
+          ],
+          "impact": "Sub-second response"
+        },
+        {
+          "title": "Fine-Tuned Domain LLM Pipeline",
+          "description": "End-to-end pipeline for fine-tuning, evaluating, and deploying domain-specific language models with automated regression testing.",
+          "tags": [
+            "Hugging Face",
+            "LoRA",
+            "PyTorch",
+            "MLflow"
+          ],
+          "impact": "4x eval coverage"
+        }
+      ]
+    },
+    "fullstack": {
+      "eyebrow": "Ingeniería Full-Stack",
+      "title": "Aplicaciones de Producción, de Principio a Fin",
+      "subtitle": "Desde el modelo de datos hasta el despliegue, propiedad completa de las aplicaciones a continuación en backend, frontend e infraestructura.",
+      "items": [
+        {
+          "title": "SaaS Analytics Dashboard",
+          "description": "A multi-tenant analytics platform with real-time charts, role-based access, and a query engine built for sub-second dashboard loads.",
+          "tags": [
+            "Next.js",
+            "TypeScript",
+            "PostgreSQL",
+            "Redis"
+          ],
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/dd3d33eb6dbe4981a0860a47418a92e9.jpg",
+          "alt": "SaaS analytics dashboard displaying charts and metrics"
+        },
+        {
+          "title": "Healthcare Scheduling Platform",
+          "description": "An appointment booking system for multi-provider clinics, with automated reminders, calendar sync, and HIPAA-conscious data handling.",
+          "tags": [
+            "React",
+            "Node.js",
+            "MongoDB",
+            "AWS"
+          ],
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/b49623d37a0f4f30a12b005755d65fcf.jpg",
+          "alt": "Healthcare appointment scheduling application on a tablet"
+        },
+        {
+          "title": "E-commerce Marketplace",
+          "description": "A multi-vendor marketplace with seller dashboards, inventory sync, and integrated checkout supporting split payouts.",
+          "tags": [
+            "Next.js",
+            "Stripe",
+            "Prisma",
+            "Supabase"
+          ],
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/45c84a74304b492882abeda9edeec348.jpg",
+          "alt": "E-commerce marketplace website displayed on a laptop"
+        },
+        {
+          "title": "Real-Time Collaboration Tool",
+          "description": "A document collaboration workspace with live multi-cursor editing, comment threads, and version history across teams.",
+          "tags": [
+            "React",
+            "Socket.io",
+            "Express",
+            "Docker"
+          ],
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/ad5090e9112a4e2f972ab7dde631d1cb.jpg",
+          "alt": "Team collaborating on software across multiple screens"
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Tienes un proyecto en mente?",
+      "subtitle": "Estoy abierto a colaboraciones en productos de IA generativa y construcciones full-stack que requieran arquitectura reflexiva y ejecución cuidadosa.",
+      "primaryLabel": "Iniciar una Conversación",
+      "secondaryLabel": "Lee Mi Historia"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Ponte en Contacto",
+      "title": "Construyamos algo inteligente juntos",
+      "subtitle": "¿Tienes un proyecto en mente, un rol para discutir o solo quieres hablar sobre sistemas de IA agéntica? Me encantaría saber de ti."
+    },
+    "form": {
+      "eyebrow": "Enviar un Mensaje",
+      "title": "Cuéntame sobre tu proyecto",
+      "subtitle": "Completa el formulario y te responderé en uno o dos días hábiles.",
+      "nameLabel": "Nombre completo",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Dirección de correo electrónico",
+      "emailPlaceholder": "jane@company.com",
+      "messageLabel": "Mensaje",
+      "messagePlaceholder": "Cuéntame un poco sobre tu proyecto u oportunidad...",
+      "submit": "Enviar mensaje",
+      "submitting": "Enviando...",
+      "successTitle": "Mensaje enviado",
+      "successBody": "Gracias por ponerte en contacto. Responderé a tu correo lo antes posible.",
+      "sendAnother": "Enviar otro mensaje",
+      "errorRequired": "Este campo es obligatorio",
+      "errorEmail": "Ingresa una dirección de correo válida",
+      "errorMessageMin": "El mensaje debe tener al menos 10 caracteres"
+    },
+    "info": {
+      "eyebrow": "Detalles de contacto",
+      "title": "Contáctame directamente",
+      "subtitle": "¿Prefieres correo o una llamada directa? Aquí es cómo encontrarme.",
+      "emailLabel": "Correo",
+      "emailValue": "samman.urooj@example.com",
+      "phoneLabel": "Teléfono",
+      "phoneValue": "+1 (555) 214-7890",
+      "linkedinLabel": "LinkedIn",
+      "linkedinValue": "linkedin.com/in/sammanurooj",
+      "locationLabel": "Ubicación",
+      "locationValue": "Remoto, disponible en todo el mundo",
+      "availabilityLabel": "Disponibilidad",
+      "availabilityValue": "Abierto a roles de tiempo completo y proyectos freelance seleccionados"
+    },
+    "social": {
+      "eyebrow": "Conexión rápida",
+      "title": "Encuéntrame en línea",
+      "subtitle": "Elige el canal que sea más fácil para ti.",
+      "linkedin": "Conectar en LinkedIn",
+      "email": "Enviar un correo",
+      "phone": "Llamar directamente"
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Acerca de Samman",
+      "title": "Ingeniería de sistemas inteligentes, de principio a fin",
+      "subtitle": "Ingeniero de IA generativa y desarrollador Full Stack que construye aplicaciones LLM de nivel producción y el software robusto que las implementa."
+    },
+    "summary": {
+      "eyebrow": "Resumen profesional",
+      "title": "Un constructor en la intersección de IA e ingeniería de software",
+      "body": "Samman Urooj es una Ingeniera de IA Generativa y Desarrolladora Full Stack que diseña e implementa aplicaciones inteligentes, desde pipelines de generación aumentada por recuperación y sistemas multiagente hasta los productos full-stack que los ponen frente a los usuarios.",
+      "body2": "Su trabajo abarca todo el ciclo de vida: enmarcar el problema, arquitectar la capa LLM y datos, y construir backends resilientes e interfaces frontend pulidas alrededor de esto. Se siente igualmente cómoda ajustando un pipeline de prompts e implementando una interfaz React de producción."
+    },
+    "skills": {
+      "eyebrow": "Habilidades técnicas",
+      "title": "Un conjunto de herramientas full-stack, construido alrededor de IA",
+      "subtitle": "Cinco áreas de enfoque que cubren todo el camino desde el modelo hasta el producto.",
+      "categories": [
+        {
+          "category": "AI & Agentic Systems",
+          "skills": [
+            "LangChain",
+            "LangGraph",
+            "AutoGen",
+            "CrewAI",
+            "RAG Pipelines",
+            "Prompt Engineering"
+          ]
+        },
+        {
+          "category": "LLM Platforms",
+          "skills": [
+            "OpenAI GPT-4",
+            "Anthropic Claude",
+            "Azure OpenAI",
+            "Hugging Face",
+            "Llama 3"
+          ]
+        },
+        {
+          "category": "Backend Engineering",
+          "skills": [
+            "Python",
+            "FastAPI",
+            "Node.js",
+            "Express",
+            "Django",
+            "REST APIs"
+          ]
+        },
+        {
+          "category": "Frontend Engineering",
+          "skills": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Tailwind CSS",
+            "Redux"
+          ]
+        },
+        {
+          "category": "Data & Cloud",
+          "skills": [
+            "AWS",
+            "Azure",
+            "Docker",
+            "Kubernetes",
+            "PostgreSQL",
+            "Pinecone"
+          ]
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "Experiencia profesional",
+      "title": "Dónde la ha llevado el trabajo",
+      "subtitle": "Una progresión desde ingeniería backend y cloud hacia desarrollo de productos con IA generativa.",
+      "items": [
+        {
+          "role": "Generative AI Engineer",
+          "company": "Core AI Platforms",
+          "period": "2023 — Present",
+          "description": "Designs and deploys production-grade LLM applications, architecting retrieval-augmented generation pipelines and multi-agent systems for enterprise clients using LangChain, LangGraph, and Azure OpenAI."
+        },
+        {
+          "role": "Full Stack Developer",
+          "company": "Digital Products Studio",
+          "period": "2021 — 2023",
+          "description": "Built and shipped full-stack web applications end to end, from React and Next.js interfaces to FastAPI and Node.js backends, across client projects in fintech and e-commerce."
+        },
+        {
+          "role": "Software Engineer",
+          "company": "Cloud Solutions Team",
+          "period": "2019 — 2021",
+          "description": "Developed scalable backend services and cloud infrastructure, focusing on API design, containerization with Docker, and CI/CD automation on AWS."
+        },
+        {
+          "role": "Junior Developer",
+          "company": "StartLine Technologies",
+          "period": "2018 — 2019",
+          "description": "Contributed to internal tooling and web applications, gaining hands-on experience with relational databases, REST APIs, and collaborative software development."
+        }
+      ]
+    },
+    "education": {
+      "eyebrow": "Educación y reconocimiento",
+      "title": "Títulos, certificaciones e hitos",
+      "subtitle": "Una base en ciencias de la computación, reforzada por especialización continua en IA aplicada.",
+      "degreesLabel": "Educación",
+      "certificationsLabel": "Certificaciones",
+      "recognitionLabel": "Reconocimiento",
+      "degrees": [
+        {
+          "degree": "B.S. in Computer Science",
+          "institution": "National University of Computer and Emerging Sciences",
+          "year": "2015 — 2019",
+          "detail": "Focused on artificial intelligence, software engineering, and distributed systems."
+        }
+      ],
+      "certifications": [
+        {
+          "name": "Generative AI with Large Language Models",
+          "issuer": "DeepLearning.AI",
+          "year": "2024"
+        },
+        {
+          "name": "Microsoft Certified: Azure AI Engineer Associate",
+          "issuer": "Microsoft",
+          "year": "2023"
+        },
+        {
+          "name": "AWS Certified Solutions Architect – Associate",
+          "issuer": "Amazon Web Services",
+          "year": "2022"
+        },
+        {
+          "name": "Meta Front-End Developer Professional Certificate",
+          "issuer": "Meta",
+          "year": "2021"
+        }
+      ],
+      "recognition": [
+        {
+          "title": "Winner, National AI Hackathon",
+          "issuer": "Agentic Systems Track",
+          "year": "2024"
+        },
+        {
+          "title": "Speaker, Women in AI Meetup",
+          "issuer": "Generative AI in Production",
+          "year": "2023"
+        },
+        {
+          "title": "Top Contributor, Open Source RAG Toolkit",
+          "issuer": "Community Project",
+          "year": "2022"
+        }
+      ]
+    },
+    "resume": {
+      "eyebrow": "CV",
+      "title": "Obtén la visión completa",
+      "subtitle": "Descarga un resumen completo de la experiencia, habilidades e historial de proyectos de Samman en un único PDF.",
+      "buttonLabel": "Descargar CV",
+      "note": "PDF, actualizado regularmente"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Ingeniera de IA Generativa y Desarrolladora Full Stack",
+      "title": "Samman Urooj",
+      "subtitle": "Diseño y lanzo productos inteligentes y escalables — desde sistemas de IA agéntica y plataformas impulsadas por LLM hasta aplicaciones full stack de nivel producción.",
+      "primaryCta": "Ver Proyectos",
+      "resumeCta": "Descargar CV",
+      "linkedinAria": "Visita el perfil de LinkedIn de Samman Urooj",
+      "imageAlt": "Retrato de Samman Urooj, ingeniera de software trabajando en su escritorio",
+      "cardName": "Samman Urooj",
+      "cardRole": "Ingeniera de IA Generativa y Desarrolladora Full Stack",
+      "badges": [
+        "AI/Agentic Systems",
+        "LLM Platforms",
+        "Full-Stack Delivery",
+        "Cloud & Data"
+      ]
+    },
+    "about": {
+      "eyebrow": "Acerca de",
+      "title": "Construyendo sistemas inteligentes que resuelven problemas reales",
+      "body": "Soy Ingeniera de IA Generativa y Desarrolladora Full Stack enfocada en convertir ideas complejas de IA en software confiable y listo para producción. Mi trabajo abarca flujos de trabajo agénticos, plataformas impulsadas por LLM, y arquitectura robusta de backend y frontend, con énfasis en rendimiento, escalabilidad y experiencia de usuario reflexiva.",
+      "imageAlt": "Samman Urooj programando en una laptop en una oficina moderna",
+      "cta": "Más sobre mi trayectoria",
+      "highlights": [
+        "Designs and deploys agentic AI systems and LLM-powered applications",
+        "Builds end-to-end full stack products, from API to interface",
+        "Works across cloud infrastructure and data pipelines",
+        "Partners closely with teams to translate requirements into shipped features"
+      ]
+    },
+    "skills": {
+      "eyebrow": "Habilidades Técnicas",
+      "title": "Un conjunto de herramientas construido para entrega full stack nativa de IA",
+      "subtitle": "Fundamentado en herramientas modernas de IA y fortalecido por sólidos fundamentos de ingeniería full stack.",
+      "categories": [
+        {
+          "name": "AI / Agentic",
+          "description": "Designing autonomous and multi-step reasoning systems that act on real-world tasks.",
+          "skills": [
+            "Agentic Workflows",
+            "RAG Pipelines",
+            "Prompt Engineering",
+            "Vector Search",
+            "Tool Calling"
+          ]
+        },
+        {
+          "name": "LLM Platforms",
+          "description": "Integrating and fine-tuning large language models for production use cases.",
+          "skills": [
+            "OpenAI API",
+            "Anthropic Claude",
+            "LangChain",
+            "LlamaIndex",
+            "Hugging Face"
+          ]
+        },
+        {
+          "name": "Backend",
+          "description": "Building reliable, well-structured server-side systems and APIs.",
+          "skills": [
+            "Python",
+            "Node.js",
+            "FastAPI",
+            "PostgreSQL",
+            "REST & GraphQL"
+          ]
+        },
+        {
+          "name": "Frontend",
+          "description": "Crafting responsive, accessible interfaces with modern frameworks.",
+          "skills": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Tailwind CSS"
+          ]
+        },
+        {
+          "name": "Data & Cloud",
+          "description": "Deploying and scaling applications with cloud infrastructure and data tooling.",
+          "skills": [
+            "AWS",
+            "Docker",
+            "CI/CD",
+            "Data Pipelines"
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "eyebrow": "Trabajo Destacado",
+      "title": "Proyectos de IA y full stack que he lanzado",
+      "subtitle": "Una muestra de trabajo reciente que abarca IA conversacional, sistemas de datos y aplicaciones web de producción.",
+      "viewAll": "Ver todos los proyectos",
+      "cardCta": "Ver detalles del proyecto",
+      "allCta": "Ver todos los proyectos",
+      "viewCta": "Ver proyecto",
+      "items": [
+        {
+          "title": "Agentic Research Assistant",
+          "description": "A multi-step AI agent that retrieves, summarizes, and cross-references research sources using retrieval-augmented generation and tool-calling.",
+          "tags": [
+            "LangChain",
+            "RAG",
+            "OpenAI API",
+            "FastAPI"
+          ],
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/e7b8eae8251648218b9021d43d2a28a7.jpg",
+          "href": "/projects"
+        },
+        {
+          "title": "Cloud Data Pipeline Platform",
+          "description": "An automated pipeline ingesting, transforming, and visualizing large datasets for real-time analytics.",
+          "tags": [
+            "AWS",
+            "Python",
+            "Docker"
+          ],
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/f92b894f698e435dac9976c6645832f8.jpg",
+          "href": "/projects"
+        },
+        {
+          "title": "Full Stack Commerce Dashboard",
+          "description": "An end-to-end dashboard for managing inventory, orders, and customer insights with a clean, responsive interface.",
+          "tags": [
+            "Next.js",
+            "TypeScript",
+            "PostgreSQL"
+          ],
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/74378989a934424c863e92656a5a7447.jpg",
+          "href": "/projects"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Construyamos algo inteligente juntos",
+      "subtitle": "Abierta a roles y colaboraciones en ingeniería de IA generativa y desarrollo full stack.",
+      "primaryCta": "Ponte en contacto",
+      "emailLabel": "Envíame un email",
+      "linkedinLabel": "Conectar en LinkedIn"
+    },
+    "contact": {
+      "emailCta": "Envíame un email",
+      "eyebrow": "Ponte en contacto",
+      "linkedinCta": "Conectar en LinkedIn",
+      "resumeCta": "Descargar currículum",
+      "subtitle": "Colaboremos en algo extraordinario.",
+      "title": "¿Listo para trabajar juntos?"
+    }
+  }
+}

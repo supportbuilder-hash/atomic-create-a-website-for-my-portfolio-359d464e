@@ -1,0 +1,54 @@
+{
+  "brand": {
+    "name": "Samman Urooj",
+    "tagline": "Generative AI Engineer & Full Stack Developer crafting intelligent, scalable digital experiences",
+    "logoUrl": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/logos/359d464e-e312-44dc-aa5d-c60d2219a5c4/b561dedaaab94c69a94e9fcc7ab7c09d.pdf"
+  },
+  "navLinks": [
+    {
+      "key": "home",
+      "href": "/"
+    },
+    {
+      "key": "projects",
+      "href": "/projects"
+    },
+    {
+      "key": "about",
+      "href": "/about"
+    },
+    {
+      "key": "contact",
+      "href": "/contact"
+    }
+  ],
+  "primaryCta": {
+    "key": "primary",
+    "href": "/contact"
+  },
+  "footerColumns": [
+    {
+      "key": "navigate",
+      "links": [
+        { "key": "projects", "href": "/projects" },
+        { "key": "about", "href": "/about" },
+        { "key": "contact", "href": "/contact" }
+      ]
+    },
+    {
+      "key": "connect",
+      "links": [
+        { "key": "email", "href": "mailto:samman.urooj@example.com" },
+        { "key": "linkedin", "href": "https://linkedin.com/in/sammanurooj" }
+      ]
+    }
+  ],
+  "socialLinks": [
+    { "platform": "linkedin", "href": "https://linkedin.com/in/sammanurooj" }
+  ],
+  "motion": {
+    "intensity": 5
+  },
+  "navbarVariant": "split",
+  "footerVariant": "columns"
+}
